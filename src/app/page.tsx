@@ -203,7 +203,7 @@ export default function ArtStudioPage() {
           text="Ready to bring transformative art into your collection or space? Let's collaborate and create something extraordinary together."
           animationType="entrance-slide"
           buttons={[
-            { text: "Start Commission", href: "#" },
+            { text: "Book Your Commission Consultation", href: "#" },
             { text: "Schedule Consultation", href: "#" }
           ]}
           background={{ variant: "plain" }}
