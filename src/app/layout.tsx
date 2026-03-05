@@ -1,31 +1,27 @@
 import type { Metadata } from "next";
-import { Montserrat, Inter } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
 import { ServiceWrapper } from "@/components/ServiceWrapper";
 import Tag from "@/tag/Tag";
-
-const montserrat = Montserrat({
-  variable: "--font-montserrat",  subsets: ["latin"],
-});
 
 const inter = Inter({
   variable: "--font-inter",  subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
-  title: "Contemporary Art by J | Original Paintings & Commissions",  description: "Discover captivating original artworks, sculptures, and bespoke commissions from contemporary artist J. Explore vibrant pieces and transform your space.",  keywords: "contemporary art, original paintings, art commissions, sculpture, mixed media, artist portfolio",  metadataBase: new URL("https://artbyj.studio"),
+  title: "Wall Refresh Bundle - Custom Art Paintings for Homes & Businesses",  description: "Transform your space with Wall Refresh Bundle - curated custom art paintings. Choose 3, 5, or 10 pieces designed for homeowners and businesses.",  keywords: "custom art paintings, wall art, interior design, art bundle, home decor, business art",  metadataBase: new URL("https://wallrefreshbundle.com"),
   alternates: {
-    canonical: "https://artbyj.studio"
+    canonical: "https://wallrefreshbundle.com"
   },
   openGraph: {
-    title: "Art by J - Contemporary Artist",    description: "Timeless art with contemporary vision. Explore original works, commissions, and artistic services.",    url: "https://artbyj.studio",    siteName: "Art by J",    type: "website",    images: [
+    title: "Wall Refresh Bundle - Custom Art for Your Space",    description: "Curated art bundles of 3, 5, or 10 custom paintings for homes and businesses.",    url: "https://wallrefreshbundle.com",    siteName: "Wall Refresh Bundle",    type: "website",    images: [
       {
-        url: "http://img.b2bpic.net/free-photo/painter-searching-fine-art-inspiration-online-her-art-craft-atelier_482257-112932.jpg",        alt: "Featured artwork from Art by J"
+        url: "http://img.b2bpic.net/free-photo/abstract-background-wallpaper-textured-acrylic-paint-with-mixed-colors_53876-134379.jpg",        alt: "Wall Refresh Bundle - Custom Art Paintings"
       }
     ]
   },
   twitter: {
-    card: "summary_large_image",    title: "Contemporary Art by J",    description: "Discover original artworks and bespoke commissions",    images: ["http://img.b2bpic.net/free-photo/painter-searching-fine-art-inspiration-online-her-art-craft-atelier_482257-112932.jpg"]
+    card: "summary_large_image",    title: "Wall Refresh Bundle - Custom Art",    description: "Transform your space with curated art bundles",    images: ["http://img.b2bpic.net/free-photo/abstract-background-wallpaper-textured-acrylic-paint-with-mixed-colors_53876-134379.jpg"]
   },
   robots: {
     index: true,
@@ -41,9 +37,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <ServiceWrapper>
-        <body
-          className={`${montserrat.variable} ${inter.variable} antialiased`}
-        >
+        <body className={`${inter.variable} antialiased`}>
           <Tag />
           {children}
         
